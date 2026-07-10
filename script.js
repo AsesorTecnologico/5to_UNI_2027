@@ -15,7 +15,8 @@ const coursesData = {
         { id: "tomo-iv", name: "Tomo IV" },
         { id: "tomo-v", name: "Tomo V" },
         { id: "tomo-vi", name: "Tomo VI" },
-        { id: "tomo-vii", name: "Tomo VII" }
+        { id: "tomo-vii", name: "Tomo VII" },
+        { id: "tomo-viii", name: "Tomo VIII" }
     ],
     driveLinks: {
         "tomo-i": {
@@ -128,6 +129,22 @@ const coursesData = {
                     4: "https://drive.google.com/drive/folders/1bMfznIqMwhjB0xrfN-Z7tUO8L5AIyGPQ?usp=drive_link",//geometria 
                     5: "https://drive.google.com/drive/folders/1-1cFcBjixlLhxm98GBGr7Bz8EIx-Tku5?usp=drive_link",//quimica 
                     6: "https://drive.google.com/drive/folders/1mx-LVte_9DLhNipBXcXgvGnrr1gvzfsJ?usp=drive_link" //trigonometria
+                }
+        },
+        "tomo-viii": {
+            2026: { 1: "https://drive.google.com/drive/folders/1uX9FvyqEvklcSUFU5egLEpJbV2M4Sg9F?usp=drive_link",//aritmetica 
+                    2: "https://drive.google.com/drive/folders/1U3x31EfDTbXoCf_-z-SYUnytHwJFE-nc?usp=drive_link",//algebra 
+                    3: "https://drive.google.com/drive/folders/1u2WqEfVpNJ806krcgbLKznIQnHdrbg9J?usp=drive_link",//fisica 
+                    4: "https://drive.google.com/drive/folders/1mT6StG6zoRLFrTqboaxcJIXX9DeySr_-?usp=drive_link",//geometria 
+                    5: "https://drive.google.com/drive/folders/1DQcjt3MpTKbNCH7BCa76X8DUsDSJzXdp?usp=drive_link",//quimica 
+                    6: "https://drive.google.com/drive/folders/124WSMWYQjUmXd27Ej_P1oslMMhF2WAAe?usp=drive_link" //trigonometria
+                    },
+            2027: { 1: "https://drive.google.com/drive/folders/1em1F8UMfjZT5VL5Yh-VNtI4rIe99anTZ?usp=drive_link",//aritmetica 
+                    2: "https://drive.google.com/drive/folders/1Yx5IIVtXMxNoPwuPJZlFsxMoatjwZTYT?usp=drive_link",//algebra 
+                    3: "https://drive.google.com/drive/folders/1MJm9OOKZ_471UCnEColH0BnlvG0HnF83?usp=drive_link",//fisica 
+                    4: "https://drive.google.com/drive/folders/1b-wHuro4WDPhu04mjyVCU53TyY7EAgpk?usp=drive_link",//geometria 
+                    5: "https://drive.google.com/drive/folders/1zKhh16wlPPR_soAF6h2CjBGYTpOnv_Nc?usp=drive_link",//quimica 
+                    6: "https://drive.google.com/drive/folders/1bfoN9f9cgO_FGbVV9-U4muAKYDm8-noT?usp=drive_link" //trigonometria
                 }
         }
     }
